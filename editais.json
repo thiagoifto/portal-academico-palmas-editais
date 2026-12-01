@@ -1,8 +1,8 @@
 {
  "versao": "editais.v1",
- "gerado_em": "2026-11-11",
- "origem": "Curadoria da GEAE — somente editais conferidos e aprovados",
- "aviso": "Prevalecem sempre o edital oficial e suas retificações. Confira datas e regras no documento publicado pelo IFTO.",
+ "gerado_em": "2026-12-01",
+ "origem": "PRÉVIA — curadoria da GEAE: publicados e conferidos aguardando aprovação",
+ "aviso": "PRÉVIA DE HOMOLOGAÇÃO — editais conferidos aguardando aprovação da GEAE; não publicada. Prevalecem sempre o edital oficial e suas retificações.",
  "categorias": {
   "ingresso": "Ingresso em cursos técnicos e superiores",
   "transferencia-reingresso": "Transferência e reingresso",
@@ -810,6 +810,26 @@
      "titulo": "Retificação nº 1 (quadro de cursos, vagas e horários)",
      "url": "https://www.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-67-2026-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-2026-2/edital-67-2026-retificacao-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas.pdf",
      "data": "2026-10-27"
+    },
+    {
+     "tipo": "resultado_definitivo",
+     "titulo": "Resultado final complementar (curso de francês)",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-67-2026-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-2026-2/edital-67-2026-complementacao-resultado-final-do-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas.pdf"
+    },
+    {
+     "tipo": "resultado_definitivo",
+     "titulo": "Resultado final",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-67-2026-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-2026-2/edital-67-2026-resultado-final-do-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas.pdf"
+    },
+    {
+     "tipo": "resultado_preliminar",
+     "titulo": "Resultado preliminar",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-67-2026-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-2026-2/edital-67-2026-resultado-preliminar-do-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas.pdf"
+    },
+    {
+     "tipo": "convocacao",
+     "titulo": "Homologação das inscrições e convocação para o teste de nivelamento",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-67-2026-processo-seletivo-simplificado-para-cursos-do-centro-de-idiomas-do-campus-palmas-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-2026-2/edital-67-2026-seletivo-centro-de-idiomas-homologacao-das-inscricoes.pdf"
     }
    ],
    "palavras_chave": [
@@ -822,8 +842,8 @@
     "nivelamento"
    ],
    "aprovacao": {
-    "data": "2026-11-01",
-    "registro": "GEAE-R413D"
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
    }
   },
   {
@@ -874,6 +894,21 @@
      "titulo": "Homologação das inscrições",
      "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-68-2026-selecao-de-monitores-para-atuar-no-centro-de-idiomas-do-campus-palmas-do-instituto-federal-do-tocantins-2026-2/edital-68-2026-homologacao-das-inscricoes-selecao-monitores-centro-de-idiomas-campus-palmas.pdf",
      "data": "2026-10-28"
+    },
+    {
+     "tipo": "resultado_preliminar",
+     "titulo": "Resultado preliminar",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-68-2026-selecao-de-monitores-para-atuar-no-centro-de-idiomas-do-campus-palmas-do-instituto-federal-do-tocantins-2026-2/edital-68-2026-resultado-preliminar-selecao-monitores-centro-de-idiomas-campus-palmas.pdf"
+    },
+    {
+     "tipo": "resultado_definitivo",
+     "titulo": "Resultado final",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-68-2026-selecao-de-monitores-para-atuar-no-centro-de-idiomas-do-campus-palmas-do-instituto-federal-do-tocantins-2026-2/edital-68-2026-resultado-final-selecao-monitores-centro-de-idiomas-campus-palmas.pdf"
+    },
+    {
+     "tipo": "convocacao",
+     "titulo": "Convocação para entrevistas",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-68-2026-selecao-de-monitores-para-atuar-no-centro-de-idiomas-do-campus-palmas-do-instituto-federal-do-tocantins-2026-2/sei_3373958_etapas_do_edital.pdf"
     }
    ],
    "palavras_chave": [
@@ -887,8 +922,8 @@
     "libras"
    ],
    "aprovacao": {
-    "data": "2026-11-01",
-    "registro": "GEAE-R413D"
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
    }
   },
   {
@@ -1054,11 +1089,10 @@
   {
    "id": "edital-24-2026-sylmara-barreira",
    "numero": "24/2026",
-   "titulo": "Programa de Incentivo à Participação Feminina na Pesquisa - Sylmara Barreira 2026",
+   "titulo": "Programa de Incentivo à Participação Feminina na Pesquisa - Sylmara Barreira 2026 (seleção de projetos para a VII Mostra Científica)",
    "categorias": [
     "outros"
    ],
-   "oportunidade_estudantil": "Bolsas de pesquisa para estudantes do Campus Palmas vinculadas aos projetos selecionados (requisitos no item 5.3 do edital)",
    "publico": "Pesquisadoras docentes proponentes e estudantes bolsistas do Campus Palmas",
    "publicado_em": "2026-03-18",
    "link_edital": "https://www.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-24-2026-selecao-de-projetos-para-vii-mostra-cientifica-do-campus-palmas/edital_24_2026_selecao_de_projetos_para_vii_mostra_cientifica_do_campus_palmas.pdf",
@@ -1068,7 +1102,38 @@
      "etapa": "inscricao",
      "inicio": "2026-03-23",
      "fim": "2026-04-21",
-     "rotulo": "Submissão das propostas"
+     "rotulo": "Submissão das propostas (prazo da Retificação nº 1)"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-04-22",
+     "rotulo": "Resultado parcial das inscrições"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2026-04-23",
+     "rotulo": "Recurso contra a homologação preliminar"
+    },
+    {
+     "etapa": "resultado_preliminar",
+     "inicio": "2026-04-28",
+     "rotulo": "Resultado preliminar da 1ª etapa (mérito científico)"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2026-04-29",
+     "rotulo": "Recurso contra o resultado preliminar"
+    },
+    {
+     "etapa": "resultado_final",
+     "inicio": "2026-04-30",
+     "rotulo": "Resultado final da 1ª etapa (mérito científico)"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-05-01",
+     "fim": "2026-11-01",
+     "rotulo": "Execução dos projetos aprovados"
     }
    ],
    "documentos": [
@@ -1105,11 +1170,427 @@
     "pesquisa",
     "iniciação científica",
     "bolsa",
-    "participação feminina"
+    "participação feminina",
+    "mostra científica"
+   ],
+   "oportunidade_estudantil": "Bolsas de pesquisa para estudantes do Campus Palmas vinculadas aos projetos selecionados (requisitos no item 5.3 do edital)",
+   "aprovacao": {
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+   }
+  },
+  {
+   "id": "edital-75-2026-vestibular-cursos-superiores-2027-1",
+   "numero": "75/2026",
+   "titulo": "Vestibular 2027/1 para Cursos Superiores — prova de redação agendada ou nota do Enem",
+   "categorias": [
+    "ingresso"
+   ],
+   "nivel": "Cursos superiores de graduação",
+   "publico": "Candidatos que concluíram o ensino médio ou o concluirão até a data limite da matrícula",
+   "publicado_em": "2026-11-18",
+   "link_edital": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-75-2026-vestibular-2027-1-para-cursos-superiores-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-modalidade-redacao/edital-75-2026-vestibular-cursos-superiores-modalidade-redacao.pdf",
+   "pagina_oficial": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-75-2026-vestibular-2027-1-para-cursos-superiores-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-modalidade-redacao",
+   "cronograma": [
+    {
+     "etapa": "inscricao",
+     "inicio": "2026-11-19",
+     "fim": "2026-12-14"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-11-25",
+     "fim": "2026-12-16",
+     "rotulo": "Provas de redação agendadas (25/11; 03, 05 e 16/12)"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-12-18",
+     "rotulo": "Lista final das inscrições homologadas"
+    },
+    {
+     "etapa": "resultado_preliminar",
+     "inicio": "2027-01-06"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2027-01-07"
+    },
+    {
+     "etapa": "resultado_final",
+     "inicio": "2027-01-08"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2027-01-11",
+     "fim": "2027-01-15",
+     "rotulo": "Matrícula da 1ª chamada"
+    },
+    {
+     "etapa": "chamada",
+     "inicio": "2027-01-18",
+     "rotulo": "Convocação da 2ª chamada"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2027-01-18",
+     "fim": "2027-01-22",
+     "rotulo": "Matrícula da 2ª chamada"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2027-02-01",
+     "rotulo": "Início das aulas"
+    }
+   ],
+   "palavras_chave": [
+    "vestibular",
+    "2027/1",
+    "enem",
+    "redação",
+    "graduação",
+    "superior",
+    "agronomia",
+    "engenharia",
+    "licenciatura",
+    "sistemas para internet",
+    "gestão pública",
+    "zootecnia"
    ],
    "aprovacao": {
-    "data": "2026-11-01",
-    "registro": "GEAE-R413D"
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+   }
+  },
+  {
+   "id": "edital-74-2026-proeja-2027-1",
+   "numero": "74/2026",
+   "titulo": "Processo Seletivo 2027/1 Simplificado para os Cursos do PROEJA (Educação Profissional integrada ao Ensino Médio na modalidade EJA)",
+   "categorias": [
+    "ingresso"
+   ],
+   "nivel": "PROEJA — técnico integrado ao ensino médio na modalidade EJA",
+   "publico": "Candidatos com ensino fundamental completo e idade acima de 18 anos",
+   "publicado_em": "2026-11-13",
+   "link_edital": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-74-2026-seletivo-dos-cursos-proeja-2027-1/edital-74-2026-processo-seletivo-20271-simplificado-para-os-cursos-do-ensino-medio-na-modalidade-de-educacao-de-jovens-e-adultos.pdf",
+   "pagina_oficial": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-74-2026-seletivo-dos-cursos-proeja-2027-1",
+   "cronograma": [
+    {
+     "etapa": "inscricao",
+     "inicio": "2026-11-14",
+     "fim": "2027-01-04",
+     "rotulo": "Inscrições presenciais ou pelo formulário indicado no edital"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2027-01-13",
+     "rotulo": "Sorteio"
+    },
+    {
+     "etapa": "resultado_final",
+     "inicio": "2027-01-15"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2027-01-16",
+     "fim": "2027-01-20",
+     "rotulo": "Matrícula presencial"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2027-02-01",
+     "rotulo": "Início das aulas"
+    }
+   ],
+   "palavras_chave": [
+    "proeja",
+    "eja",
+    "jovens e adultos",
+    "operador de computador",
+    "auxiliar de geoprocessamento",
+    "sorteio",
+    "2027/1",
+    "noturno"
+   ],
+   "aprovacao": {
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+   }
+  },
+  {
+   "id": "edital-72-2026-tecnicos-subsequentes-2027-1",
+   "numero": "72/2026",
+   "titulo": "Processo Seletivo 2027/1 dos Cursos Técnicos Subsequentes",
+   "categorias": [
+    "ingresso"
+   ],
+   "nivel": "Cursos técnicos subsequentes",
+   "publico": "Candidatos que concluíram o ensino médio",
+   "publicado_em": "2026-11-12",
+   "link_edital": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-72-2026-seletivo-2027-1-dos-cursos-tecnicos-subsequentes/edital-72-2026-seletivo-cursos-tecnicos-subsequentes-2027-1.pdf",
+   "pagina_oficial": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-72-2026-seletivo-2027-1-dos-cursos-tecnicos-subsequentes",
+   "cronograma": [
+    {
+     "etapa": "inscricao",
+     "inicio": "2026-11-14",
+     "fim": "2027-01-04",
+     "rotulo": "Inscrições pelo formulário indicado na Retificação nº 1"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2027-01-06",
+     "rotulo": "Divulgação das inscrições homologadas"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2027-01-07",
+     "rotulo": "Recurso contra as inscrições homologadas"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2027-01-08",
+     "rotulo": "Lista final das inscrições homologadas"
+    },
+    {
+     "etapa": "resultado_preliminar",
+     "inicio": "2027-01-13"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2027-01-14",
+     "rotulo": "Recurso contra o resultado preliminar"
+    },
+    {
+     "etapa": "resultado_final",
+     "inicio": "2027-01-15"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2027-01-16",
+     "fim": "2027-01-20",
+     "rotulo": "Matrícula da 1ª chamada (on-line)"
+    },
+    {
+     "etapa": "chamada",
+     "inicio": "2027-01-22",
+     "rotulo": "Convocação da 2ª chamada"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2027-01-22",
+     "fim": "2027-01-26",
+     "rotulo": "Matrícula da 2ª chamada (on-line)"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2027-02-01",
+     "rotulo": "Início das aulas"
+    }
+   ],
+   "documentos": [
+    {
+     "tipo": "retificacao",
+     "titulo": "Retificação nº 1 (link do formulário de inscrição)",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-72-2026-seletivo-2027-1-dos-cursos-tecnicos-subsequentes/edital-72-2026-retificacao-seletivo-cursos-tecnicos-subsequentes-2027-1.pdf",
+     "data": "2026-11-17"
+    }
+   ],
+   "palavras_chave": [
+    "técnico subsequente",
+    "subsequente",
+    "2027/1",
+    "agrimensura",
+    "eletrotécnica",
+    "guia de turismo",
+    "secretariado",
+    "segurança do trabalho"
+   ],
+   "aprovacao": {
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+   }
+  },
+  {
+   "id": "edital-71-2026-transferencia-externa-reingresso-tecnicos-2027-1",
+   "numero": "71/2026",
+   "titulo": "Seleção para Transferência Externa e Reingresso — Cursos Técnicos 2027/1",
+   "categorias": [
+    "transferencia-reingresso"
+   ],
+   "nivel": "Técnico integrado ao ensino médio, técnico subsequente e PROEJA",
+   "publico": "Estudantes de outras instituições (transferência externa) e ex-estudantes do IFTO (reingresso, só subsequente e PROEJA)",
+   "publicado_em": "2026-11-06",
+   "link_edital": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1/edital-71-selecao-para-transferencia-e-reingresso-2027-1.pdf",
+   "pagina_oficial": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1",
+   "cronograma": [
+    {
+     "etapa": "inscricao",
+     "inicio": "2026-11-09",
+     "fim": "2026-11-19"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-11-24",
+     "rotulo": "Homologação das inscrições"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2026-11-25",
+     "rotulo": "Recurso contra as inscrições homologadas"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-11-27",
+     "rotulo": "Resultado das inscrições homologadas"
+    },
+    {
+     "etapa": "resultado_preliminar",
+     "inicio": "2026-12-09"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2026-12-10",
+     "rotulo": "Recurso contra o resultado preliminar"
+    },
+    {
+     "etapa": "resultado_final",
+     "inicio": "2026-12-11"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2026-12-11",
+     "fim": "2026-12-18",
+     "rotulo": "Matrículas on-line"
+    }
+   ],
+   "documentos": [
+    {
+     "tipo": "comunicado",
+     "titulo": "Homologação final das inscrições",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1/edital-71-homologacao-final-inscricoes-para-transferencia-e-reingresso-2027-1-1.pdf"
+    },
+    {
+     "tipo": "comunicado",
+     "titulo": "Homologação das inscrições",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1/edital-71-homologacao-inscricoes-para-transferencia-e-reingresso-2027-1-1.pdf"
+    },
+    {
+     "tipo": "retificacao",
+     "titulo": "Retificação do cronograma",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1/edital-71-retificacao-cronogramaselecao-para-transferencia-e-reingresso-2027-1-1.pdf",
+     "data": "2026-11-24"
+    }
+   ],
+   "palavras_chave": [
+    "transferência",
+    "transferência externa",
+    "reingresso",
+    "técnico",
+    "ensino médio integrado",
+    "subsequente",
+    "proeja",
+    "2027/1",
+    "vagas ociosas"
+   ],
+   "substitui_previsao": {
+    "ingresso": "2027/1",
+    "nivel": "Ensino Médio Integrado"
+   },
+   "aprovacao": {
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+   }
+  },
+  {
+   "id": "edital-70-2026-transferencia-portador-reingresso-superiores-2027-1",
+   "numero": "70/2026",
+   "titulo": "Seleção para Transferência Interna, Transferência Externa, Portador de Título, Mudança de Turno e Reingresso — Cursos Superiores 2027/1",
+   "categorias": [
+    "transferencia-reingresso",
+    "portador-diploma"
+   ],
+   "nivel": "Cursos superiores de graduação",
+   "publico": "Estudantes de graduação (transferência e mudança de turno), portadores de diploma e ex-estudantes (reingresso)",
+   "publicado_em": "2026-11-06",
+   "link_edital": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1/edital-70-2026-transferencia-cursos-superiores-ingresso-2027-1.pdf",
+   "pagina_oficial": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1",
+   "cronograma": [
+    {
+     "etapa": "inscricao",
+     "inicio": "2026-11-09",
+     "fim": "2026-11-19"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-11-24",
+     "rotulo": "Homologação das inscrições"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2026-11-25",
+     "rotulo": "Recurso contra as inscrições homologadas"
+    },
+    {
+     "etapa": "outro",
+     "inicio": "2026-11-27",
+     "rotulo": "Resultado das inscrições homologadas"
+    },
+    {
+     "etapa": "resultado_preliminar",
+     "inicio": "2026-12-09"
+    },
+    {
+     "etapa": "recurso",
+     "inicio": "2026-12-10",
+     "rotulo": "Recurso contra o resultado preliminar"
+    },
+    {
+     "etapa": "resultado_final",
+     "inicio": "2026-12-11"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2026-12-11",
+     "fim": "2026-12-18",
+     "rotulo": "Matrículas on-line"
+    }
+   ],
+   "documentos": [
+    {
+     "tipo": "comunicado",
+     "titulo": "Resultado final das inscrições homologadas",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1/edital-70-2026-homologacao-inscricoes-definitiva-transferencia-cursos-superiores-ingresso-2027-1.pdf"
+    },
+    {
+     "tipo": "comunicado",
+     "titulo": "Homologação das inscrições",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1/edital-70-2026-homologacao-inscricoes-transferencia-cursos-superiores-ingresso-2027-1.pdf"
+    },
+    {
+     "tipo": "retificacao",
+     "titulo": "Retificação do cronograma",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1/edital-70-2026-retificacao-cronograma-transferencia-cursos-superiores-ingresso-2027-1.pdf",
+     "data": "2026-11-24"
+    }
+   ],
+   "palavras_chave": [
+    "transferência",
+    "transferência interna",
+    "transferência externa",
+    "portador de diploma",
+    "portador de título",
+    "mudança de turno",
+    "reingresso",
+    "graduação",
+    "2027/1"
+   ],
+   "substitui_previsao": {
+    "ingresso": "2027/1",
+    "nivel": "Ensino Superior"
+   },
+   "aprovacao": {
+    "data": "2026-12-01",
+    "registro": "PREVIA-SEM-APROVACAO-GEAE"
    }
   }
  ]
