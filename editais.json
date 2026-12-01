@@ -1089,7 +1089,7 @@
   {
    "id": "edital-24-2026-sylmara-barreira",
    "numero": "24/2026",
-   "titulo": "Programa de Incentivo à Participação Feminina na Pesquisa - Sylmara Barreira 2026 (seleção de projetos para a VII Mostra Científica)",
+   "titulo": "Programa de Incentivo à Participação Feminina na Pesquisa - Sylmara Barreira 2026",
    "categorias": [
     "outros"
    ],
@@ -1170,8 +1170,7 @@
     "pesquisa",
     "iniciação científica",
     "bolsa",
-    "participação feminina",
-    "mostra científica"
+    "participação feminina"
    ],
    "oportunidade_estudantil": "Bolsas de pesquisa para estudantes do Campus Palmas vinculadas aos projetos selecionados (requisitos no item 5.3 do edital)",
    "aprovacao": {
@@ -1492,10 +1491,16 @@
     "2027/1",
     "vagas ociosas"
    ],
-   "substitui_previsao": {
-    "ingresso": "2027/1",
-    "nivel": "Ensino Médio Integrado"
-   },
+   "substitui_previsao": [
+    {
+     "ingresso": "2027/1",
+     "nivel": "Ensino Médio Integrado"
+    },
+    {
+     "ingresso": "2027/1",
+     "nivel": "Técnico Subsequente e PROEJA"
+    }
+   ],
    "aprovacao": {
     "data": "2026-12-01",
     "registro": "PREVIA-SEM-APROVACAO-GEAE"
