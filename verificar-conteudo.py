@@ -79,6 +79,13 @@ def verificar(raiz, producao=False):
         for e in dados["editais"]:
             if isinstance(e, dict) and FICTICIO.search(" ".join(str(e.get(k, "")) for k in ("id", "titulo", "numero", "observacao_publica"))):
                 erros.append(f"edital {e.get('id', '?')}: conteúdo fictício ou de teste não pode ir para a main")
+        # EDI-02: arquivo de prévia de homologação (registro PREVIA-... ou origem/aviso de prévia) nunca vai para a main.
+        if re.search(r"pr[eé]via", f"{dados.get('origem', '')} {dados.get('aviso', '')}", re.I):
+            erros.append("origem/aviso de prévia de homologação não pode ir para a main")
+        for e in dados["editais"]:
+            registro = str(((e.get("aprovacao") or {}) if isinstance(e, dict) else {}).get("registro", ""))
+            if re.match(r"PREVIA", registro, re.I):
+                erros.append(f"edital {e.get('id', '?')}: registro de prévia (sem aprovação da GEAE) não pode ir para a main")
     return erros
 
 
