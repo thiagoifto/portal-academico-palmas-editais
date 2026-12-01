@@ -1,8 +1,8 @@
 {
  "versao": "editais.v1",
  "gerado_em": "2026-12-01",
- "origem": "PRÉVIA — curadoria da GEAE: publicados e conferidos aguardando aprovação",
- "aviso": "PRÉVIA DE HOMOLOGAÇÃO — editais conferidos aguardando aprovação da GEAE; não publicada. Prevalecem sempre o edital oficial e suas retificações.",
+ "origem": "Curadoria da GEAE — somente editais conferidos e aprovados",
+ "aviso": "Prevalecem sempre o edital oficial e suas retificações. Confira datas e regras no documento publicado pelo IFTO.",
  "categorias": {
   "ingresso": "Ingresso em cursos técnicos e superiores",
   "transferencia-reingresso": "Transferência e reingresso",
@@ -843,7 +843,7 @@
    ],
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   },
   {
@@ -923,7 +923,7 @@
    ],
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   },
   {
@@ -1175,7 +1175,7 @@
    "oportunidade_estudantil": "Bolsas de pesquisa para estudantes do Campus Palmas vinculadas aos projetos selecionados (requisitos no item 5.3 do edital)",
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   },
   {
@@ -1258,7 +1258,7 @@
    ],
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   },
   {
@@ -1313,7 +1313,7 @@
    ],
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   },
   {
@@ -1406,7 +1406,7 @@
    ],
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   },
   {
@@ -1503,7 +1503,7 @@
    ],
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   },
   {
@@ -1595,7 +1595,7 @@
    },
    "aprovacao": {
     "data": "2026-12-01",
-    "registro": "PREVIA-SEM-APROVACAO-GEAE"
+    "registro": "GEAE-2026-12-01-01"
    }
   }
  ]
