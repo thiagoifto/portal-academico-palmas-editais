@@ -17,6 +17,10 @@ EDITAL = {"id", "numero", "titulo", "categorias", "nivel", "publico", "publicado
           "cronograma", "documentos", "palavras_chave", "substitui_previsao", "aprovacao", "observacao_publica", "oportunidade_estudantil",
           "abrangencia", "vigencia"}
 HOSTS = ("https://www.ifto.edu.br/", "https://ifto.edu.br/", "https://portal.ifto.edu.br/", "https://suap.ifto.edu.br/")
+# EDI-02-R1 (D33, registro GEAE-2026-12-03-01): exceções NOMINAIS de link de inscrição fora dos domínios do IFTO, cada uma
+# limitada ao par exato (id do edital, URL) confirmado pela GEAE. Nenhum domínio é liberado de forma geral; o mesmo par consta
+# em admin/editais/links-inscricao-autorizados.json no Portal.
+LINKS_INSCRICAO_AUTORIZADOS = {("edital-74-2026-proeja-2027-1", "https://forms.gle/3uT9Zq17ZHcEc3aCA")}
 CPF = re.compile(r"\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 TELEFONE = re.compile(r"(\(\d{2}\)\s?|\b\d{2}\s)9?\d{4}[-\s]?\d{4}\b")
@@ -66,10 +70,12 @@ def verificar(raiz, producao=False):
         extras = sorted(set(e) - EDITAL)
         if extras:
             erros.append(f"edital {e.get('id', i)}: campos não previstos {extras}")
+    autorizados = {f"editais[{i}].link_inscricao" for i, e in enumerate(dados["editais"])
+                   if isinstance(e, dict) and (e.get("id"), e.get("link_inscricao")) in LINKS_INSCRICAO_AUTORIZADOS}
     for caminho, t in textos(dados):
         chave = caminho.rsplit(".", 1)[-1]
         if chave in ("link_edital", "link_inscricao", "pagina_oficial", "url"):
-            if not t.startswith(HOSTS):
+            if not t.startswith(HOSTS) and caminho not in autorizados:
                 erros.append(f"{caminho}: endereço fora dos domínios oficiais do IFTO")
             continue  # endereços oficiais podem conter números longos
         for nome, padrao in (("CPF", CPF), ("e-mail", EMAIL), ("telefone", TELEFONE), ("número longo (matrícula/documento)", MATRICULA)):
