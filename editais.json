@@ -1,6 +1,6 @@
 {
  "versao": "editais.v1",
- "gerado_em": "2026-12-01",
+ "gerado_em": "2026-12-03",
  "origem": "Curadoria da GEAE — somente editais conferidos e aprovados",
  "aviso": "Prevalecem sempre o edital oficial e suas retificações. Confira datas e regras no documento publicado pelo IFTO.",
  "categorias": {
@@ -1272,6 +1272,7 @@
    "publico": "Candidatos com ensino fundamental completo e idade acima de 18 anos",
    "publicado_em": "2026-11-13",
    "link_edital": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-74-2026-seletivo-dos-cursos-proeja-2027-1/edital-74-2026-processo-seletivo-20271-simplificado-para-os-cursos-do-ensino-medio-na-modalidade-de-educacao-de-jovens-e-adultos.pdf",
+   "link_inscricao": "https://forms.gle/3uT9Zq17ZHcEc3aCA",
    "pagina_oficial": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-74-2026-seletivo-dos-cursos-proeja-2027-1",
    "cronograma": [
     {
@@ -1312,8 +1313,8 @@
     "noturno"
    ],
    "aprovacao": {
-    "data": "2026-12-01",
-    "registro": "GEAE-2026-12-01-01"
+    "data": "2026-12-03",
+    "registro": "GEAE-2026-12-03-01"
    }
   },
   {
