@@ -1466,7 +1466,8 @@
     },
     {
      "etapa": "resultado_final",
-     "inicio": "2026-12-14"
+     "inicio": "2026-12-14",
+     "rotulo": "Resultado final previsto no cronograma retificado"
     },
     {
      "etapa": "matricula",
@@ -1577,7 +1578,8 @@
     },
     {
      "etapa": "resultado_final",
-     "inicio": "2026-12-14"
+     "inicio": "2026-12-14",
+     "rotulo": "Resultado final previsto no cronograma retificado"
     },
     {
      "etapa": "matricula",
@@ -1717,7 +1719,7 @@
    "documentos": [
     {
      "tipo": "outro",
-     "titulo": "ANEXO I - CRONOGRAMA",
+     "titulo": "Anexo I — Cronograma. O ano do sorteio diverge das etapas seguintes. Aguarde confirmação oficial da data.",
      "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-1-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
     },
     {
