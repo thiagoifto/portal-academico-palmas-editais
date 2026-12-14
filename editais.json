@@ -1,6 +1,6 @@
 {
  "versao": "editais.v1",
- "gerado_em": "2026-12-03",
+ "gerado_em": "2026-12-13",
  "origem": "Curadoria da GEAE — somente editais conferidos e aprovados",
  "aviso": "Prevalecem sempre o edital oficial e suas retificações. Confira datas e regras no documento publicado pelo IFTO.",
  "categorias": {
@@ -1257,9 +1257,21 @@
     "zootecnia"
    ],
    "aprovacao": {
-    "data": "2026-12-01",
-    "registro": "GEAE-2026-12-01-01"
-   }
+    "data": "2026-12-13",
+    "registro": "GEAE-D01-EDI-R1-20261213"
+   },
+   "documentos": [
+    {
+     "tipo": "comunicado",
+     "titulo": "Homologação das inscrições para a prova de redação de 05/12/2026",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-75-2026-vestibular-2027-1-para-cursos-superiores-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-modalidade-redacao/edital-75-2026-vestibular-cursos-superiores-modalidade-redacao-05-12.pdf"
+    },
+    {
+     "tipo": "comunicado",
+     "titulo": "Homologação das inscrições para a prova de redação de 03/12/2026",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-75-2026-vestibular-2027-1-para-cursos-superiores-do-instituto-federal-de-educacao-ciencia-e-tecnologia-do-tocantins-modalidade-redacao/edital-75-2026-vestibular-cursos-superiores-modalidade-redacao-03-12.pdf"
+    }
+   ]
   },
   {
    "id": "edital-74-2026-proeja-2027-1",
@@ -1445,21 +1457,21 @@
     },
     {
      "etapa": "resultado_preliminar",
-     "inicio": "2026-12-09"
+     "inicio": "2026-12-11"
     },
     {
      "etapa": "recurso",
-     "inicio": "2026-12-10",
+     "inicio": "2026-12-12",
      "rotulo": "Recurso contra o resultado preliminar"
     },
     {
      "etapa": "resultado_final",
-     "inicio": "2026-12-11"
+     "inicio": "2026-12-14"
     },
     {
      "etapa": "matricula",
-     "inicio": "2026-12-11",
-     "fim": "2026-12-18",
+     "inicio": "2026-12-14",
+     "fim": "2026-12-21",
      "rotulo": "Matrículas on-line"
     }
    ],
@@ -1479,6 +1491,18 @@
      "titulo": "Retificação do cronograma",
      "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1/edital-71-retificacao-cronogramaselecao-para-transferencia-e-reingresso-2027-1-1.pdf",
      "data": "2026-11-24"
+    },
+    {
+     "tipo": "resultado_preliminar",
+     "titulo": "RESULTADO PRELIMINAR",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1/edital-71-resultado-preliminar-selecao-para-transferencia-e-reingresso-2027-1.pdf",
+     "data": "2026-12-11"
+    },
+    {
+     "tipo": "retificacao",
+     "titulo": "RETIFICAÇÃO DO CRONOGRAMA",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-71-2026-selecao-para-transferencia-externa-e-reingresso-2027-1/edital-71-retificacao-selecao-para-transferencia-e-reingresso-2027-1.pdf",
+     "data": "2026-12-10"
     }
    ],
    "palavras_chave": [
@@ -1503,9 +1527,10 @@
     }
    ],
    "aprovacao": {
-    "data": "2026-12-01",
-    "registro": "GEAE-2026-12-01-01"
-   }
+    "data": "2026-12-13",
+    "registro": "GEAE-D01-EDI-R1-20261213"
+   },
+   "observacao_publica": "A retificação de 10/12 prevê resultado final para 14/12/2026 e matrículas de 14 a 21/12/2026. Consulte os atos publicados na página oficial."
   },
   {
    "id": "edital-70-2026-transferencia-portador-reingresso-superiores-2027-1",
@@ -1543,21 +1568,21 @@
     },
     {
      "etapa": "resultado_preliminar",
-     "inicio": "2026-12-09"
+     "inicio": "2026-12-11"
     },
     {
      "etapa": "recurso",
-     "inicio": "2026-12-10",
+     "inicio": "2026-12-12",
      "rotulo": "Recurso contra o resultado preliminar"
     },
     {
      "etapa": "resultado_final",
-     "inicio": "2026-12-11"
+     "inicio": "2026-12-14"
     },
     {
      "etapa": "matricula",
-     "inicio": "2026-12-11",
-     "fim": "2026-12-18",
+     "inicio": "2026-12-14",
+     "fim": "2026-12-21",
      "rotulo": "Matrículas on-line"
     }
    ],
@@ -1577,6 +1602,18 @@
      "titulo": "Retificação do cronograma",
      "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1/edital-70-2026-retificacao-cronograma-transferencia-cursos-superiores-ingresso-2027-1.pdf",
      "data": "2026-11-24"
+    },
+    {
+     "tipo": "resultado_preliminar",
+     "titulo": "RESULTADO PRELIMINAR",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1/edital-70-2026-resultado-preliminar-transferencia-cursos-superiores-ingresso-2027-1.pdf",
+     "data": "2026-12-11"
+    },
+    {
+     "tipo": "retificacao",
+     "titulo": "RETIFICAÇÃO DO CRONOGRAMA",
+     "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-70-2026-selecao-para-transferencia-interna-transferencia-externa-portador-de-titulo-mudanca-de-turno-e-reingresso-2014-ingresso-em-2027-1/edital-70-2026-retificacao-transferencia-cursos-superiores-ingresso-2027-1.pdf",
+     "data": "2026-12-10"
     }
    ],
    "palavras_chave": [
@@ -1595,9 +1632,165 @@
     "nivel": "Ensino Superior"
    },
    "aprovacao": {
-    "data": "2026-12-01",
-    "registro": "GEAE-2026-12-01-01"
-   }
+    "data": "2026-12-13",
+    "registro": "GEAE-D01-EDI-R1-20261213"
+   },
+   "observacao_publica": "A retificação de 10/12 prevê resultado final para 14/12/2026 e matrículas de 14 a 21/12/2026. Consulte os atos publicados na página oficial."
+  },
+  {
+   "id": "edital-78-2026-tecnicos-subsequentes-ead",
+   "numero": "78/2026",
+   "titulo": "Cursos técnicos subsequentes em Secretaria Escolar e Multimeios Didáticos — EaD",
+   "categorias": [
+    "ingresso"
+   ],
+   "nivel": "Técnico subsequente",
+   "publico": "Candidatos com ensino médio concluído até a matrícula e em exercício na rede pública de educação básica, com vínculo e função compatível conforme o edital.",
+   "publicado_em": "2026-12-08",
+   "link_edital": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf",
+   "pagina_oficial": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead",
+   "link_inscricao": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/link-de-inscricao",
+   "cronograma": [
+    {
+     "etapa": "inscricao",
+     "inicio": "2026-12-08",
+     "fim": "2026-12-16"
+    },
+    {
+     "etapa": "resultado_preliminar",
+     "rotulo": "Resultado preliminar da análise documental das inscrições",
+     "inicio": "2026-12-18"
+    },
+    {
+     "etapa": "recurso",
+     "rotulo": "Recurso contra indeferimento da inscrição",
+     "inicio": "2026-12-18",
+     "fim": "2026-12-21"
+    },
+    {
+     "etapa": "outro",
+     "rotulo": "Homologação final das inscrições e números para sorteio",
+     "inicio": "2026-12-22"
+    },
+    {
+     "etapa": "chamada",
+     "rotulo": "Convocação para ações afirmativas, se aplicável",
+     "inicio": "2027-01-05"
+    },
+    {
+     "etapa": "outro",
+     "rotulo": "Procedimentos de ações afirmativas, conforme convocação",
+     "inicio": "2027-01-07",
+     "fim": "2027-01-08"
+    },
+    {
+     "etapa": "outro",
+     "rotulo": "Resultado preliminar das ações afirmativas e prazo de recursos",
+     "inicio": "2027-01-11"
+    },
+    {
+     "etapa": "resultado_final",
+     "inicio": "2027-01-13"
+    },
+    {
+     "etapa": "matricula",
+     "inicio": "2027-01-14",
+     "fim": "2027-01-18",
+     "rotulo": "Matrícula da primeira chamada"
+    },
+    {
+     "etapa": "chamada",
+     "rotulo": "Publicação da segunda chamada, se houver",
+     "inicio": "2027-01-20"
+    },
+    {
+     "etapa": "outro",
+     "rotulo": "Início previsto das atividades acadêmicas",
+     "inicio": "2027-01-25"
+    },
+    {
+     "etapa": "outro",
+     "rotulo": "Aula magna dos cursos",
+     "inicio": "2027-01-27"
+    }
+   ],
+   "documentos": [
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO I - CRONOGRAMA",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-1-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO II - QUADRO DE VAGAS POR CURSO",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-2-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO III - INFORMAÇÕES SOBRE OS CURSOS",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-3-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO IV - DECLARAÇÃO DE VÍNCULO E EXERCÍCIO PROFISSIONAL",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-4-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO V - DOCUMENTOS PARA INSCRIÇÃO E MATRÍCULA",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-5-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO VI - DOCUMENTAÇÃO E INFORMAÇÕES PARA RESERVA DE VAGAS",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-6-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO VII - DECLARAÇÃO DE CIÊNCIA DA MODALIDADE EaD E DA PPS",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-7-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO VIII - DECLARAÇÃO DE FONTE DE RENDA",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-8-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO IX - FORMULÁRIO DE AUTODECLARAÇÃO DE COR/ETNIA",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-9-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO X - DECLARAÇÃO DE TRABALHO AUTÔNOMO/ATIVIDADE RURAL",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-10-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO XI - DECLARAÇÃO DE PERTENCIMENTO ÉTNICO QUILOMBOLA",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-11-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO XII - TERMO DE AUTORIZAÇÃO DE USO DE IMAGEM, VOZ E TEXTO",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-12-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    },
+    {
+     "tipo": "outro",
+     "titulo": "ANEXO XIII - REQUERIMENTO DE RECURSO",
+     "url": "https://ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-anexo-13-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead.pdf"
+    }
+   ],
+   "palavras_chave": [
+    "EaD",
+    "Secretaria Escolar",
+    "Multimeios Didáticos"
+   ],
+   "aprovacao": {
+    "data": "2026-12-13",
+    "registro": "GEAE-D01-EDI-R1-20261213"
+   },
+   "observacao_publica": "O Anexo I indica 22/12/2027 para o sorteio e prevê etapas posteriores em janeiro de 2027. A data do sorteio aguarda esclarecimento institucional. Acompanhe a página oficial."
   }
  ]
 }
