@@ -20,7 +20,8 @@ HOSTS = ("https://www.ifto.edu.br/", "https://ifto.edu.br/", "https://portal.ift
 # EDI-02-R1 (D33, registro GEAE-2026-12-03-01): exceções NOMINAIS de link de inscrição fora dos domínios do IFTO, cada uma
 # limitada ao par exato (id do edital, URL) confirmado pela GEAE. Nenhum domínio é liberado de forma geral; o mesmo par consta
 # em admin/editais/links-inscricao-autorizados.json no Portal.
-LINKS_INSCRICAO_AUTORIZADOS = {("edital-74-2026-proeja-2027-1", "https://forms.gle/3uT9Zq17ZHcEc3aCA")}
+LINKS_INSCRICAO_AUTORIZADOS = {("edital-74-2026-proeja-2027-1", "https://forms.gle/3uT9Zq17ZHcEc3aCA"),
+                              ("chamada-publica-08-2026-exame-proficiencia-centro-idiomas", "https://forms.gle/B6t3DfoEHJqvazff6")}
 CPF = re.compile(r"\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 TELEFONE = re.compile(r"(\(\d{2}\)\s?|\b\d{2}\s)9?\d{4}[-\s]?\d{4}\b")
