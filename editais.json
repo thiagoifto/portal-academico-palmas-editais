@@ -1845,6 +1845,97 @@
         "registro": "GEAE-2026-12-22-AUT27-R3-D01"
       },
       "observacao_publica": "Retificação 01 (17/12/2026): inscrições até 27/12/2026; resultado preliminar em 29/12; recursos de 29 a 30/12; homologação final das inscrições e sorteio em 04/01/2027. O Anexo I original é histórico e foi substituído pela retificação, que esclarece o ano do sorteio. Demais etapas permanecem conforme o cronograma retificado."
+    },
+    {
+      "id": "chamada-publica-08-2026-exame-proficiencia-centro-idiomas",
+      "numero": "08/2026",
+      "titulo": "Chamada Pública 08/2026 — Exame de proficiência em inglês e espanhol 2026/2",
+      "categorias": [
+        "centro-idiomas"
+      ],
+      "nivel": "Pós-graduação stricto sensu",
+      "publico": "Estudantes e candidatos a cursos stricto sensu, servidores e comunidade externa conforme requisitos da chamada",
+      "oportunidade_estudantil": "Exame do Centro de Idiomas do Campus Palmas para candidatos e estudantes de pós-graduação stricto sensu.",
+      "publicado_em": "2026-12-14",
+      "link_edital": "https://www.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/chamada-publica-no-8-2026-para-participacao-em-exame-de-proficiencia-em-lingua-estrangeira-ingles-e-espapanhol-2026-2/chamada-publica-8-exame-de-proficiencia-em-ligua-estrangeira-2026-2.pdf/view",
+      "pagina_oficial": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/chamada-publica-no-8-2026-para-participacao-em-exame-de-proficiencia-em-lingua-estrangeira-ingles-e-espapanhol-2026-2",
+      "cronograma": [
+        {
+          "etapa": "inscricao",
+          "rotulo": "Inscrições",
+          "inicio": "2026-12-15",
+          "fim": "2027-01-10"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Homologação das inscrições",
+          "inicio": "2027-01-11",
+          "fim": "2027-01-11"
+        },
+        {
+          "etapa": "chamada",
+          "rotulo": "Convocação para prova escrita presencial",
+          "inicio": "2027-01-18",
+          "fim": "2027-01-18"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Prova escrita presencial",
+          "inicio": "2027-02-03",
+          "fim": "2027-02-03"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Divulgação dos gabaritos",
+          "inicio": "2027-02-05",
+          "fim": "2027-02-05"
+        },
+        {
+          "etapa": "resultado_preliminar",
+          "rotulo": "Resultado preliminar",
+          "inicio": "2027-02-15",
+          "fim": "2027-02-15"
+        },
+        {
+          "etapa": "recurso",
+          "rotulo": "Recursos até 23h59 (e-mail institucional indicado na retificação)",
+          "inicio": "2027-02-16",
+          "fim": "2027-02-16"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Resultado dos recursos interpostos",
+          "inicio": "2027-02-17",
+          "fim": "2027-02-17"
+        },
+        {
+          "etapa": "resultado_final",
+          "rotulo": "Resultado final",
+          "inicio": "2027-02-19",
+          "fim": "2027-02-19"
+        }
+      ],
+      "documentos": [
+        {
+          "tipo": "retificacao",
+          "titulo": "Retificação nº 1 — cronograma de 21/12/2026",
+          "data": "2026-12-21",
+          "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/chamada-publica-no-8-2026-para-participacao-em-exame-de-proficiencia-em-lingua-estrangeira-ingles-e-espapanhol-2026-2/chamada-publica-8-retificacao-exame-de-proficiencia-em-ligua-estrangeira-2026-2.pdf/view"
+        }
+      ],
+      "palavras_chave": [
+        "proficiência",
+        "inglês",
+        "espanhol",
+        "Centro de Idiomas",
+        "pós-graduação"
+      ],
+      "observacao_publica": "Cronograma conforme Retificação nº 1 de 21/12/2026 (SEI 3433372). Prova presencial em 03/02/2027 no Centro de Idiomas; recursos até 23h59 de 16/02/2027. Consulte a fonte oficial.",
+      "aprovacao": {
+        "data": "2026-12-22",
+        "registro": "GEAE-2026-12-22-AUT27-R4-D11"
+      },
+      "link_inscricao": "https://forms.gle/B6t3DfoEHJqvazff6"
     }
   ]
 }
