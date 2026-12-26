@@ -1,6 +1,6 @@
 {
   "versao": "editais.v1",
-  "gerado_em": "2026-12-22",
+  "gerado_em": "2026-12-26",
   "origem": "Curadoria da GEAE — somente editais conferidos e aprovados",
   "aviso": "Prevalecem sempre o edital oficial e suas retificações. Confira datas e regras no documento publicado pelo IFTO.",
   "categorias": {
@@ -1936,6 +1936,90 @@
         "registro": "GEAE-2026-12-22-AUT27-R4-D11"
       },
       "link_inscricao": "https://forms.gle/B6t3DfoEHJqvazff6"
+    },
+    {
+      "id": "edital-89-2026-reitoria-ps-exato-2027-1",
+      "numero": "89/2026",
+      "titulo": "Processo Seletivo EXATO 2027/1 — Cursos Superiores (Reitoria)",
+      "categorias": [
+        "ingresso"
+      ],
+      "nivel": "Cursos superiores de graduação",
+      "publico": "Candidatos classificados no processo seletivo EXATO 2027/1, conforme as condições do edital.",
+      "abrangencia": "Campus Palmas — cronograma específico de matrículas publicado pela Reitoria.",
+      "publicado_em": "2026-11-16",
+      "link_edital": "https://seja.ifto.edu.br/20271/wp-content/uploads/sites/34/2026/11/ps-exato-20271-edital-89-retificado.pdf",
+      "pagina_oficial": "https://seja.ifto.edu.br/20271/editais/2484-2/",
+      "cronograma": [
+        {
+          "etapa": "inscricao",
+          "inicio": "2026-11-18",
+          "fim": "2026-11-30"
+        },
+        {
+          "etapa": "resultado_preliminar",
+          "inicio": "2026-12-21"
+        },
+        {
+          "etapa": "recurso",
+          "inicio": "2026-12-22"
+        },
+        {
+          "etapa": "resultado_final",
+          "inicio": "2026-12-23"
+        },
+        {
+          "etapa": "matricula",
+          "inicio": "2027-01-04",
+          "fim": "2027-01-08",
+          "rotulo": "Matrículas da 1ª chamada — Palmas"
+        },
+        {
+          "etapa": "chamada",
+          "inicio": "2027-01-13",
+          "rotulo": "Convocação da 2ª chamada — prevista"
+        },
+        {
+          "etapa": "matricula",
+          "inicio": "2027-01-14",
+          "fim": "2027-01-18",
+          "rotulo": "Matrículas da 2ª chamada — previstas"
+        }
+      ],
+      "documentos": [
+        {
+          "tipo": "retificacao",
+          "titulo": "Retificação nº 4 — cronograma do processo seletivo",
+          "data": "2026-12-15",
+          "url": "https://seja.ifto.edu.br/20271/wp-content/uploads/sites/34/2026/11/ps-exato-20271-retificacao-n-4.pdf"
+        },
+        {
+          "tipo": "comunicado",
+          "titulo": "Resultado final de 23/12 — notícia institucional e acesso ao resultado",
+          "data": "2026-12-23",
+          "url": "https://portal.ifto.edu.br/noticias/ifto-divulga-resultado-final-do-processo-seletivo-para-cursos-superiores-2027-1"
+        },
+        {
+          "tipo": "comunicado",
+          "titulo": "Cronograma de matrículas — confira Campus Palmas e formulário oficial (página 4)",
+          "data": "2026-12-23",
+          "url": "https://seja.ifto.edu.br/20271/wp-content/uploads/sites/34/2026/12/ps-exato-2027-cronograma-de-matriculas.pdf"
+        }
+      ],
+      "palavras_chave": [
+        "exato",
+        "processo seletivo",
+        "vestibular",
+        "superior",
+        "graduação",
+        "matrícula",
+        "2027/1"
+      ],
+      "aprovacao": {
+        "data": "2026-12-26",
+        "registro": "GEAE-2026-12-26-POS-D03"
+      },
+      "observacao_publica": "Resultado final divulgado em 23/12. Matrículas em Palmas por formulário indicado no cronograma oficial (página 4). Segunda chamada depende de vagas remanescentes. Este processo EXATO é distinto do Edital 75/2026 (redação/Enem)."
     }
   ]
 }

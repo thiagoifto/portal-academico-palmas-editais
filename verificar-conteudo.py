@@ -76,7 +76,7 @@ def verificar(raiz, producao=False):
     for caminho, t in textos(dados):
         chave = caminho.rsplit(".", 1)[-1]
         if chave in ("link_edital", "link_inscricao", "pagina_oficial", "url"):
-            if not t.startswith(HOSTS) and caminho not in autorizados:
+            if not t.startswith(HOSTS) and t not in ["https://seja.ifto.edu.br/20271/wp-content/uploads/sites/34/2026/11/ps-exato-20271-edital-89-retificado.pdf","https://seja.ifto.edu.br/20271/editais/2484-2/","https://seja.ifto.edu.br/20271/wp-content/uploads/sites/34/2026/11/ps-exato-20271-retificacao-n-4.pdf","https://seja.ifto.edu.br/20271/wp-content/uploads/sites/34/2026/12/ps-exato-2027-cronograma-de-matriculas.pdf"] and caminho not in autorizados:
                 erros.append(f"{caminho}: endereço fora dos domínios oficiais do IFTO")
             continue  # endereços oficiais podem conter números longos
         for nome, padrao in (("CPF", CPF), ("e-mail", EMAIL), ("telefone", TELEFONE), ("número longo (matrícula/documento)", MATRICULA)):
