@@ -1,6 +1,6 @@
 {
   "versao": "editais.v1",
-  "gerado_em": "2026-12-26",
+  "gerado_em": "2027-01-01",
   "origem": "Curadoria da GEAE — somente editais conferidos e aprovados",
   "aviso": "Prevalecem sempre o edital oficial e suas retificações. Confira datas e regras no documento publicado pelo IFTO.",
   "categorias": {
@@ -1697,69 +1697,68 @@
         {
           "etapa": "inscricao",
           "inicio": "2026-12-08",
-          "fim": "2026-12-27"
+          "fim": "2027-01-20"
         },
         {
           "etapa": "resultado_preliminar",
-          "rotulo": "Resultado preliminar da análise documental das inscrições",
-          "inicio": "2026-12-29"
+          "rotulo": "Resultado preliminar da análise documental e homologação das inscrições",
+          "inicio": "2027-01-22"
         },
         {
           "etapa": "recurso",
-          "rotulo": "Recurso contra indeferimento da inscrição",
-          "inicio": "2026-12-29",
-          "fim": "2026-12-30"
+          "rotulo": "Recurso contra indeferimento da inscrição conforme Anexo XIII",
+          "inicio": "2027-01-22"
         },
         {
           "etapa": "outro",
           "rotulo": "Homologação final das inscrições e números para sorteio",
-          "inicio": "2027-01-04"
-        },
-        {
-          "etapa": "outro",
-          "rotulo": "Sorteio público e classificação preliminar",
-          "inicio": "2027-01-04"
-        },
-        {
-          "etapa": "chamada",
-          "rotulo": "Convocação para ações afirmativas, se aplicável",
-          "inicio": "2027-01-05"
-        },
-        {
-          "etapa": "outro",
-          "rotulo": "Procedimentos de ações afirmativas, conforme convocação",
-          "inicio": "2027-01-07",
-          "fim": "2027-01-08"
-        },
-        {
-          "etapa": "outro",
-          "rotulo": "Resultado preliminar das ações afirmativas e prazo de recursos",
-          "inicio": "2027-01-11"
-        },
-        {
-          "etapa": "resultado_final",
-          "inicio": "2027-01-13"
-        },
-        {
-          "etapa": "matricula",
-          "inicio": "2027-01-14",
-          "fim": "2027-01-18",
-          "rotulo": "Matrícula da primeira chamada"
-        },
-        {
-          "etapa": "chamada",
-          "rotulo": "Publicação da segunda chamada, se houver",
-          "inicio": "2027-01-20"
-        },
-        {
-          "etapa": "outro",
-          "rotulo": "Início previsto das atividades acadêmicas",
           "inicio": "2027-01-25"
         },
         {
           "etapa": "outro",
-          "rotulo": "Aula magna dos cursos",
-          "inicio": "2027-01-27"
+          "rotulo": "Sorteio público eletrônico e classificação preliminar",
+          "inicio": "2027-01-25"
+        },
+        {
+          "etapa": "chamada",
+          "rotulo": "Convocação para ações afirmativas, se aplicável",
+          "inicio": "2027-01-26"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Heteroidentificação, verificação e documentação, conforme convocação",
+          "inicio": "2027-01-27",
+          "fim": "2027-01-28"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Resultado preliminar das ações afirmativas e prazo de recursos",
+          "inicio": "2027-01-29"
+        },
+        {
+          "etapa": "resultado_final",
+          "inicio": "2027-02-01"
+        },
+        {
+          "etapa": "matricula",
+          "inicio": "2027-02-01",
+          "rotulo": "Matrícula da primeira chamada pelo SUAP",
+          "fim": "2027-02-05"
+        },
+        {
+          "etapa": "chamada",
+          "rotulo": "Publicação da segunda chamada, se houver",
+          "inicio": "2027-02-05"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Início previsto das atividades acadêmicas",
+          "inicio": "2027-02-11"
+        },
+        {
+          "etapa": "outro",
+          "rotulo": "Aula magna on-line",
+          "inicio": "2027-02-11"
         }
       ],
       "documentos": [
@@ -1833,6 +1832,12 @@
           "titulo": "Retificação 01 — cronograma vigente (inscrições até 27/12/2026)",
           "data": "2026-12-17",
           "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-retificacao-01-seletivo-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-ead-pdf.pdf/view"
+        },
+        {
+          "tipo": "retificacao",
+          "titulo": "Retificação 02 — novo cronograma do Anexo I",
+          "data": "2026-12-28",
+          "url": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-campus-palmas-retificacao-anexo-i.pdf"
         }
       ],
       "palavras_chave": [
@@ -1841,10 +1846,10 @@
         "Multimeios Didáticos"
       ],
       "aprovacao": {
-        "data": "2026-12-22",
-        "registro": "GEAE-2026-12-22-AUT27-R3-D01"
+        "data": "2027-01-01",
+        "registro": "GEAE-EDI-R2-D01-20270101"
       },
-      "observacao_publica": "Retificação 01 (17/12/2026): inscrições até 27/12/2026; resultado preliminar em 29/12; recursos de 29 a 30/12; homologação final das inscrições e sorteio em 04/01/2027. O Anexo I original é histórico e foi substituído pela retificação, que esclarece o ano do sorteio. Demais etapas permanecem conforme o cronograma retificado."
+      "observacao_publica": "A Retificação 02 substitui o cronograma anterior. Inscrições on-line até 20/01/2027. Resultado preliminar e recurso contra indeferimento em 22/01. Homologação final das inscrições e sorteio previstos para 25/01. Consulte a retificação para conferir as etapas e os canais de atendimento."
     },
     {
       "id": "chamada-publica-08-2026-exame-proficiencia-centro-idiomas",
